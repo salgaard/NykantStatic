@@ -1,0 +1,425 @@
+{
+  "table": "Lengths",
+  "rows": [
+    {
+      "Id": 1,
+      "ProductId": 4,
+      "ProductReferenceId": 4,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 2,
+      "ProductId": 12,
+      "ProductReferenceId": 6,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 3,
+      "ProductId": 12,
+      "ProductReferenceId": 9,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 4,
+      "ProductId": 12,
+      "ProductReferenceId": 12,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 5,
+      "ProductId": 12,
+      "ProductReferenceId": 15,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 6,
+      "ProductId": 13,
+      "ProductReferenceId": 4,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 7,
+      "ProductId": 13,
+      "ProductReferenceId": 7,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 8,
+      "ProductId": 13,
+      "ProductReferenceId": 10,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 9,
+      "ProductId": 13,
+      "ProductReferenceId": 13,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 10,
+      "ProductId": 14,
+      "ProductReferenceId": 5,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 11,
+      "ProductId": 14,
+      "ProductReferenceId": 8,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 12,
+      "ProductId": 14,
+      "ProductReferenceId": 11,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 13,
+      "ProductId": 14,
+      "ProductReferenceId": 14,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 14,
+      "ProductId": 11,
+      "ProductReferenceId": 14,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 15,
+      "ProductId": 15,
+      "ProductReferenceId": 6,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 16,
+      "ProductId": 15,
+      "ProductReferenceId": 12,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 17,
+      "ProductId": 15,
+      "ProductReferenceId": 15,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 18,
+      "ProductId": 18,
+      "ProductReferenceId": 18,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Naturolie-115cm",
+      "Length": "115 cm."
+    },
+    {
+      "Id": 19,
+      "ProductId": 18,
+      "ProductReferenceId": 21,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Naturolie-170cm",
+      "Length": "170 cm."
+    },
+    {
+      "Id": 20,
+      "ProductId": 19,
+      "ProductReferenceId": 19,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Hvidolie-115cm",
+      "Length": "115 cm."
+    },
+    {
+      "Id": 21,
+      "ProductId": 19,
+      "ProductReferenceId": 22,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Hvidolie-170cm",
+      "Length": "170 cm."
+    },
+    {
+      "Id": 22,
+      "ProductId": 20,
+      "ProductReferenceId": 20,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Sortolie-115cm",
+      "Length": "115 cm."
+    },
+    {
+      "Id": 23,
+      "ProductId": 20,
+      "ProductReferenceId": 23,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Sortolie-170cm",
+      "Length": "170 cm."
+    },
+    {
+      "Id": 24,
+      "ProductId": 21,
+      "ProductReferenceId": 18,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Naturolie-115cm",
+      "Length": "115 cm."
+    },
+    {
+      "Id": 25,
+      "ProductId": 21,
+      "ProductReferenceId": 21,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Naturolie-170cm",
+      "Length": "170 cm."
+    },
+    {
+      "Id": 26,
+      "ProductId": 22,
+      "ProductReferenceId": 19,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Hvidolie-115cm",
+      "Length": "115 cm."
+    },
+    {
+      "Id": 27,
+      "ProductId": 22,
+      "ProductReferenceId": 22,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Hvidolie-170cm",
+      "Length": "170 cm."
+    },
+    {
+      "Id": 28,
+      "ProductId": 15,
+      "ProductReferenceId": 9,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 29,
+      "ProductId": 11,
+      "ProductReferenceId": 11,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 30,
+      "ProductId": 11,
+      "ProductReferenceId": 8,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 31,
+      "ProductId": 11,
+      "ProductReferenceId": 5,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 32,
+      "ProductId": 4,
+      "ProductReferenceId": 7,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 33,
+      "ProductId": 4,
+      "ProductReferenceId": 10,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 34,
+      "ProductId": 4,
+      "ProductReferenceId": 13,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 35,
+      "ProductId": 5,
+      "ProductReferenceId": 5,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 36,
+      "ProductId": 5,
+      "ProductReferenceId": 8,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 37,
+      "ProductId": 5,
+      "ProductReferenceId": 11,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 38,
+      "ProductId": 5,
+      "ProductReferenceId": 14,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 39,
+      "ProductId": 6,
+      "ProductReferenceId": 6,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 40,
+      "ProductId": 6,
+      "ProductReferenceId": 9,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 41,
+      "ProductId": 6,
+      "ProductReferenceId": 12,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 42,
+      "ProductId": 6,
+      "ProductReferenceId": 15,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 43,
+      "ProductId": 7,
+      "ProductReferenceId": 4,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 44,
+      "ProductId": 7,
+      "ProductReferenceId": 7,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 45,
+      "ProductId": 7,
+      "ProductReferenceId": 10,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 46,
+      "ProductId": 7,
+      "ProductReferenceId": 13,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 47,
+      "ProductId": 8,
+      "ProductReferenceId": 5,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 48,
+      "ProductId": 8,
+      "ProductReferenceId": 8,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 49,
+      "ProductId": 8,
+      "ProductReferenceId": 11,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 50,
+      "ProductId": 8,
+      "ProductReferenceId": 14,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Sortolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 51,
+      "ProductId": 9,
+      "ProductReferenceId": 6,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 52,
+      "ProductId": 9,
+      "ProductReferenceId": 9,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 53,
+      "ProductId": 9,
+      "ProductReferenceId": 12,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 54,
+      "ProductId": 9,
+      "ProductReferenceId": 15,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Naturolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 55,
+      "ProductId": 10,
+      "ProductReferenceId": 4,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-40cm",
+      "Length": "40 cm."
+    },
+    {
+      "Id": 56,
+      "ProductId": 10,
+      "ProductReferenceId": 7,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-60cm",
+      "Length": "60 cm."
+    },
+    {
+      "Id": 57,
+      "ProductId": 10,
+      "ProductReferenceId": 10,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-80cm",
+      "Length": "80 cm."
+    },
+    {
+      "Id": 58,
+      "ProductId": 10,
+      "ProductReferenceId": 13,
+      "ProductReferenceUrlName": "Væghylde-Massivt-Egetræ-Hvidolie-100cm",
+      "Length": "100 cm."
+    },
+    {
+      "Id": 59,
+      "ProductId": 23,
+      "ProductReferenceId": 20,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Sortolie-115cm",
+      "Length": "115 cm."
+    },
+    {
+      "Id": 60,
+      "ProductId": 23,
+      "ProductReferenceId": 23,
+      "ProductReferenceUrlName": "Bænk-Massivt-Egetræ-Sortolie-170cm",
+      "Length": "170 cm."
+    }
+  ]
+}

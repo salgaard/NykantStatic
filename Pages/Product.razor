@@ -1,0 +1,69 @@
+﻿@page "/Produkt/{Id:int}"
+@inject CategoryService categoryService
+@inject ImageService imageService
+@inject ProductService productService
+@inject ProductLengthService productLengthService
+@inject ColorService colorService
+@inject NavigationManager Nav
+
+<link rel="stylesheet" type="text/css" href="https://static.nykant.dk/css/product-details.min.css" />
+<link rel="stylesheet" type="text/css" href="https://static.nykant.dk/css/karusel.min.css" />
+
+@if (loading)
+{
+    <Loading />
+}
+else
+{
+    if(Item != null)
+    {
+        <PageTitle>@Item.MetaTitle</PageTitle>
+    }
+
+
+    <ProductDetails Id="@Id" Colors="@Colors" ProductLengths="@ProductLengths" Products="@Products" Categories="@Categories" Images="@Images" OnUpdate="Update" />
+
+    <script src="https://static.nykant.dk/JS/swiped-events.min.js"></script>
+    <script src="https://static.nykant.dk/JS/product-slideshow.min.js"></script>
+    <script src="/JS/product-details.js"></script>
+}
+
+
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+
+    bool loading = true;
+    private List<Models.Category> Categories { get; set; }
+    private List<Color> Colors { get; set; }
+    private List<Models.Product> Products { get; set; }
+    private List<ProductLength> ProductLengths { get; set; }
+    private List<Image> Images { get; set; }
+    private List<Image> SlideImages { get; set; }
+    private List<Color> ItemColors { get; set; }
+    private Models.Category Category { get; set; }
+    private List<ProductLength> ItemProductLengths { get; set; }
+    private Models.Product Item { get; set; }
+    private string query { get; set; }
+    int count = 1;
+
+    protected override async Task OnInitializedAsync()
+    {
+        Categories = await categoryService.GetCategoriesAsync();
+        Products = await productService.GetProductsAsync();
+        Colors = await colorService.GetColorsAsync();
+        ProductLengths = await productLengthService.GetProductLengthsAsync();
+        Images = await imageService.GetImagesAsync();
+
+        loading = false;
+        StateHasChanged();
+    }
+
+    public void Update(int id)
+    {
+        Id = id;
+        Nav.NavigateTo($"/produkt/{Id}");
+        StateHasChanged();
+    }
+}

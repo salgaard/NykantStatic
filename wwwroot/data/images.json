@@ -1,0 +1,3426 @@
+{
+	"table": "Images",
+	"rows":
+	[
+		{
+			"Id": 344,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 3,
+			"Alt": "Tøjbøjle i massivt egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-1db.png"
+		},
+		{
+			"Id": 345,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 14,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-3df.png"
+		},
+		{
+			"Id": 346,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 14,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-3db.png"
+		},
+		{
+			"Id": 347,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 14,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-2ds.png"
+		},
+		{
+			"Id": 348,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 14,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-2df.png"
+		},
+		{
+			"Id": 349,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 14,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-2db.png"
+		},
+		{
+			"Id": 350,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 14,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-1ds.png"
+		},
+		{
+			"Id": 351,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 14,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-1df.png"
+		},
+		{
+			"Id": 352,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 14,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-1db.png"
+		},
+		{
+			"Id": 353,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 12,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-3ds.png"
+		},
+		{
+			"Id": 354,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 12,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-3df.png"
+		},
+		{
+			"Id": 355,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 12,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-3db.png"
+		},
+		{
+			"Id": 356,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 12,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-2ds.png"
+		},
+		{
+			"Id": 357,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 12,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-2df.png"
+		},
+		{
+			"Id": 358,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 12,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-2db.png"
+		},
+		{
+			"Id": 359,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 12,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-1ds.png"
+		},
+		{
+			"Id": 360,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 12,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-1df.png"
+		},
+		{
+			"Id": 361,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 12,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-80cm-1db.png"
+		},
+		{
+			"Id": 362,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 14,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-100cm-3ds.png"
+		},
+		{
+			"Id": 363,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 9,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-3ds.png"
+		},
+		{
+			"Id": 364,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 5,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-1db.png"
+		},
+		{
+			"Id": 365,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 5,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-1ds.png"
+		},
+		{
+			"Id": 366,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 11,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-1df.png"
+		},
+		{
+			"Id": 367,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 11,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-1db.png"
+		},
+		{
+			"Id": 368,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 8,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-3ds.png"
+		},
+		{
+			"Id": 369,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 8,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-3df.png"
+		},
+		{
+			"Id": 370,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 8,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-3db.png"
+		},
+		{
+			"Id": 371,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 8,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-2ds.png"
+		},
+		{
+			"Id": 372,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 8,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-2df.png"
+		},
+		{
+			"Id": 373,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 8,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-2db.png"
+		},
+		{
+			"Id": 374,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 8,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-1ds.png"
+		},
+		{
+			"Id": 375,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 8,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-1df.png"
+		},
+		{
+			"Id": 376,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 8,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-60cm-1db.png"
+		},
+		{
+			"Id": 377,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 5,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-3ds.png"
+		},
+		{
+			"Id": 378,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 5,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-3df.png"
+		},
+		{
+			"Id": 379,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 5,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-3db.png"
+		},
+		{
+			"Id": 380,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 5,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-2ds.png"
+		},
+		{
+			"Id": 381,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 5,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-2df.png"
+		},
+		{
+			"Id": 382,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 5,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-2db.png"
+		},
+		{
+			"Id": 383,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 5,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-40cm-1df.png"
+		},
+		{
+			"Id": 384,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 9,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-3df.png"
+		},
+		{
+			"Id": 385,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 9,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-3db.png"
+		},
+		{
+			"Id": 386,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 9,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-2ds.png"
+		},
+		{
+			"Id": 387,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 15,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-1db.png"
+		},
+		{
+			"Id": 388,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 10,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-3ds.png"
+		},
+		{
+			"Id": 389,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 10,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-3df.png"
+		},
+		{
+			"Id": 390,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 10,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-3db.png"
+		},
+		{
+			"Id": 391,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 10,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-2ds.png"
+		},
+		{
+			"Id": 392,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 10,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-2df.png"
+		},
+		{
+			"Id": 393,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 10,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-2db.png"
+		},
+		{
+			"Id": 394,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 10,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-1ds.png"
+		},
+		{
+			"Id": 395,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 10,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-1df.png"
+		},
+		{
+			"Id": 396,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 10,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-80cm-1db.png"
+		},
+		{
+			"Id": 397,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 7,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-3ds.png"
+		},
+		{
+			"Id": 398,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 7,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-3df.png"
+		},
+		{
+			"Id": 399,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 7,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-3db.png"
+		},
+		{
+			"Id": 400,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 7,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-2ds.png"
+		},
+		{
+			"Id": 401,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 7,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-2df.png"
+		},
+		{
+			"Id": 402,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 7,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-2db.png"
+		},
+		{
+			"Id": 403,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 7,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-1ds.png"
+		},
+		{
+			"Id": 404,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 15,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-1df.png"
+		},
+		{
+			"Id": 405,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 15,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-1ds.png"
+		},
+		{
+			"Id": 406,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 15,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-2db.png"
+		},
+		{
+			"Id": 407,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 15,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-2df.png"
+		},
+		{
+			"Id": 408,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 9,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-2df.png"
+		},
+		{
+			"Id": 409,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 9,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-2db.png"
+		},
+		{
+			"Id": 410,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 9,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-1ds.png"
+		},
+		{
+			"Id": 411,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 9,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-1df.png"
+		},
+		{
+			"Id": 412,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 9,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-60cm-1db.png"
+		},
+		{
+			"Id": 413,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 6,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-3ds.png"
+		},
+		{
+			"Id": 414,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 6,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-3df.png"
+		},
+		{
+			"Id": 415,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 6,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-3db.png"
+		},
+		{
+			"Id": 416,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 11,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-1ds.png"
+		},
+		{
+			"Id": 417,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 6,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-2ds.png"
+		},
+		{
+			"Id": 418,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 6,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-2db.png"
+		},
+		{
+			"Id": 419,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 6,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-1ds.png"
+		},
+		{
+			"Id": 420,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 6,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-1df.png"
+		},
+		{
+			"Id": 421,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 6,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-1db.png"
+		},
+		{
+			"Id": 422,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 15,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-3ds.png"
+		},
+		{
+			"Id": 423,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 15,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-3df.png"
+		},
+		{
+			"Id": 424,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 15,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-3db.png"
+		},
+		{
+			"Id": 425,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 15,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-100cm-2ds.png"
+		},
+		{
+			"Id": 426,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 6,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Naturolie-40cm-2df.png"
+		},
+		{
+			"Id": 427,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 11,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-2db.png"
+		},
+		{
+			"Id": 428,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 11,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-2df.png"
+		},
+		{
+			"Id": 429,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 11,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-2ds.png"
+		},
+		{
+			"Id": 430,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 31,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-1ds.png"
+		},
+		{
+			"Id": 431,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 31,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-1df.png"
+		},
+		{
+			"Id": 432,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 31,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-1db.png"
+		},
+		{
+			"Id": 433,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-6ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-6df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-6ds.png"
+		},
+		{
+			"Id": 434,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-6df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-6df.png"
+		},
+		{
+			"Id": 435,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-6db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-6db.png"
+		},
+		{
+			"Id": 436,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-5ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-5df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-5ds.png"
+		},
+		{
+			"Id": 437,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-5df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-5df.png"
+		},
+		{
+			"Id": 438,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-5db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-5db.png"
+		},
+		{
+			"Id": 439,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-4ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-4df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-4ds.png"
+		},
+		{
+			"Id": 440,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-4df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-4df.png"
+		},
+		{
+			"Id": 441,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-4db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-4db.png"
+		},
+		{
+			"Id": 442,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-3ds.png"
+		},
+		{
+			"Id": 443,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-3df.png"
+		},
+		{
+			"Id": 444,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-3db.png"
+		},
+		{
+			"Id": 445,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-2ds.png"
+		},
+		{
+			"Id": 446,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-2df.png"
+		},
+		{
+			"Id": 447,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 31,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-2db.png"
+		},
+		{
+			"Id": 448,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 31,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-2df.png"
+		},
+		{
+			"Id": 449,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 31,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-2ds.png"
+		},
+		{
+			"Id": 450,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 31,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-3db.png"
+		},
+		{
+			"Id": 451,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 32,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-3db.png"
+		},
+		{
+			"Id": 452,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 32,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-2ds.png"
+		},
+		{
+			"Id": 453,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 32,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-2df.png"
+		},
+		{
+			"Id": 454,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 32,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-2db.png"
+		},
+		{
+			"Id": 455,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 32,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-1ds.png"
+		},
+		{
+			"Id": 456,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 32,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-1df.png"
+		},
+		{
+			"Id": 457,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 32,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-1db.png"
+		},
+		{
+			"Id": 458,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 30,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-3ds.png"
+		},
+		{
+			"Id": 459,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-2db.png"
+		},
+		{
+			"Id": 460,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 30,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-3df.png"
+		},
+		{
+			"Id": 461,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 30,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-2ds.png"
+		},
+		{
+			"Id": 462,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 30,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-2df.png"
+		},
+		{
+			"Id": 463,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 30,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-2db.png"
+		},
+		{
+			"Id": 464,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 30,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-1ds.png"
+		},
+		{
+			"Id": 465,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 30,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-1df.png"
+		},
+		{
+			"Id": 466,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 30,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-1db.png"
+		},
+		{
+			"Id": 467,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 31,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-3ds.png"
+		},
+		{
+			"Id": 468,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 31,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Hvidolie-3df.png"
+		},
+		{
+			"Id": 469,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 30,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Naturolie-3db.png"
+		},
+		{
+			"Id": 470,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 7,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-1df.png"
+		},
+		{
+			"Id": 471,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-1ds.png"
+		},
+		{
+			"Id": 472,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-1db.png"
+		},
+		{
+			"Id": 473,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-5df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-5df.png"
+		},
+		{
+			"Id": 474,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-5db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-5db.png"
+		},
+		{
+			"Id": 475,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-4ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-4df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-4ds.png"
+		},
+		{
+			"Id": 476,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-4df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-4df.png"
+		},
+		{
+			"Id": 477,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-4db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-4db.png"
+		},
+		{
+			"Id": 478,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-3ds.png"
+		},
+		{
+			"Id": 479,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-3df.png"
+		},
+		{
+			"Id": 480,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-3db.png"
+		},
+		{
+			"Id": 481,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-2ds.png"
+		},
+		{
+			"Id": 482,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-2df.png"
+		},
+		{
+			"Id": 483,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-2db.png"
+		},
+		{
+			"Id": 484,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-1ds.png"
+		},
+		{
+			"Id": 485,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-1df.png"
+		},
+		{
+			"Id": 486,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-1db.png"
+		},
+		{
+			"Id": 487,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 11,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-3ds.png"
+		},
+		{
+			"Id": 488,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 11,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-3df.png"
+		},
+		{
+			"Id": 489,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 11,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Sortolie-80cm-3db.png"
+		},
+		{
+			"Id": 490,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-5ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-5df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-5ds.png"
+		},
+		{
+			"Id": 491,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-6db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-6db.png"
+		},
+		{
+			"Id": 492,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-6df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-6df.png"
+		},
+		{
+			"Id": 493,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-6ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-6df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 28,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Hvidolie-6ds.png"
+		},
+		{
+			"Id": 494,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-6ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-6df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-6ds.png"
+		},
+		{
+			"Id": 495,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-6df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-6df.png"
+		},
+		{
+			"Id": 496,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-6db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-6db.png"
+		},
+		{
+			"Id": 497,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-5ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-5df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-5ds.png"
+		},
+		{
+			"Id": 498,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-5df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-5df.png"
+		},
+		{
+			"Id": 499,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-5db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-5db.png"
+		},
+		{
+			"Id": 500,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-4ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-4df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-4ds.png"
+		},
+		{
+			"Id": 501,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-4df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-4df.png"
+		},
+		{
+			"Id": 502,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 29,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Sortolie-1df.png"
+		},
+		{
+			"Id": 503,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-4db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-4db.png"
+		},
+		{
+			"Id": 504,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-3df.png"
+		},
+		{
+			"Id": 505,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-3db.png"
+		},
+		{
+			"Id": 506,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-2ds.png"
+		},
+		{
+			"Id": 507,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-2df.png"
+		},
+		{
+			"Id": 508,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-2db.png"
+		},
+		{
+			"Id": 509,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-1ds.png"
+		},
+		{
+			"Id": 510,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-1df.png"
+		},
+		{
+			"Id": 511,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-1db.png"
+		},
+		{
+			"Id": 512,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 27,
+			"Alt": "Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Tøjstativ-Naturolie-3ds.png"
+		},
+		{
+			"Id": 513,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 7,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-60cm-1db.png"
+		},
+		{
+			"Id": 514,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 4,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-3ds.png"
+		},
+		{
+			"Id": 515,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 4,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-3df.png"
+		},
+		{
+			"Id": 516,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 18,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-3db.png"
+		},
+		{
+			"Id": 517,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 18,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-2ds.png"
+		},
+		{
+			"Id": 518,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 18,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-2df.png"
+		},
+		{
+			"Id": 519,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 18,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-2db.png"
+		},
+		{
+			"Id": 520,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 18,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-1ds.png"
+		},
+		{
+			"Id": 521,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 18,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-1df.png"
+		},
+		{
+			"Id": 522,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 18,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-1db.png"
+		},
+		{
+			"Id": 523,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 22,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-3ds.png"
+		},
+		{
+			"Id": 524,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 22,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-3df.png"
+		},
+		{
+			"Id": 525,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 22,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-3db.png"
+		},
+		{
+			"Id": 526,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 22,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-2ds.png"
+		},
+		{
+			"Id": 527,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 22,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-2df.png"
+		},
+		{
+			"Id": 528,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 22,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-2db.png"
+		},
+		{
+			"Id": 529,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 22,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-1ds.png"
+		},
+		{
+			"Id": 530,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 22,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-1df.png"
+		},
+		{
+			"Id": 531,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 22,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-170cm-1db.png"
+		},
+		{
+			"Id": 532,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 19,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-3ds.png"
+		},
+		{
+			"Id": 533,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 18,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-3df.png"
+		},
+		{
+			"Id": 534,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 18,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-115cm-3ds.png"
+		},
+		{
+			"Id": 535,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 21,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-1db.png"
+		},
+		{
+			"Id": 536,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 21,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-1df.png"
+		},
+		{
+			"Id": 537,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 23,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-1df.png"
+		},
+		{
+			"Id": 538,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 23,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-1db.png"
+		},
+		{
+			"Id": 539,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 20,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-3ds.png"
+		},
+		{
+			"Id": 540,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 20,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-3df.png"
+		},
+		{
+			"Id": 541,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 20,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-3db.png"
+		},
+		{
+			"Id": 542,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 20,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-2ds.png"
+		},
+		{
+			"Id": 543,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 20,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-2df.png"
+		},
+		{
+			"Id": 544,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 20,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-2db.png"
+		},
+		{
+			"Id": 545,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 19,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-3df.png"
+		},
+		{
+			"Id": 546,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 20,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-1ds.png"
+		},
+		{
+			"Id": 547,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 20,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-1db.png"
+		},
+		{
+			"Id": 548,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 21,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-3ds.png"
+		},
+		{
+			"Id": 549,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 21,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-3df.png"
+		},
+		{
+			"Id": 550,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 21,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-3db.png"
+		},
+		{
+			"Id": 551,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 21,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-2ds.png"
+		},
+		{
+			"Id": 552,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 21,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-2df.png"
+		},
+		{
+			"Id": 553,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 21,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-2db.png"
+		},
+		{
+			"Id": 554,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 21,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Naturolie-170cm-1ds.png"
+		},
+		{
+			"Id": 555,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 20,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-115cm-1df.png"
+		},
+		{
+			"Id": 556,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 23,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-1ds.png"
+		},
+		{
+			"Id": 557,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 19,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-3db.png"
+		},
+		{
+			"Id": 558,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 19,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-2df.png"
+		},
+		{
+			"Id": 559,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 2,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-2ds.png"
+		},
+		{
+			"Id": 560,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 2,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-2df.png"
+		},
+		{
+			"Id": 561,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 2,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-2db.png"
+		},
+		{
+			"Id": 562,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 2,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-1ds.png"
+		},
+		{
+			"Id": 563,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 2,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-1df.png"
+		},
+		{
+			"Id": 564,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 2,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Sortolie-1db.png"
+		},
+		{
+			"Id": 565,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 1,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-2ds.png"
+		},
+		{
+			"Id": 566,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 1,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-2df.png"
+		},
+		{
+			"Id": 567,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 1,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-2db.png"
+		},
+		{
+			"Id": 568,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 1,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-1ds.png"
+		},
+		{
+			"Id": 569,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 1,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-1df.png"
+		},
+		{
+			"Id": 570,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 1,
+			"Alt": "Tøjbøjle I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Naturolie-1db.png"
+		},
+		{
+			"Id": 571,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 3,
+			"Alt": "Tøjbøjle i massivt egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-2ds.png"
+		},
+		{
+			"Id": 572,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 3,
+			"Alt": "Tøjbøjle i massivt egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-2df.png"
+		},
+		{
+			"Id": 573,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 3,
+			"Alt": "Tøjbøjle i massivt egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-2db.png"
+		},
+		{
+			"Id": 574,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 3,
+			"Alt": "Tøjbøjle i massivt egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-1ds.png"
+		},
+		{
+			"Id": 575,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 3,
+			"Alt": "Tøjbøjle i massivt egetræ",
+			"Path": "Egetræsmøbler/Træbøjler/Tøjbøjle-Hvidolie-1df.png"
+		},
+		{
+			"Id": 576,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 17,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-1db.png"
+		},
+		{
+			"Id": 577,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 17,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-1df.png"
+		},
+		{
+			"Id": 578,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 17,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-1ds.png"
+		},
+		{
+			"Id": 579,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 17,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-2db.png"
+		},
+		{
+			"Id": 580,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 19,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-2db.png"
+		},
+		{
+			"Id": 581,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 19,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-1ds.png"
+		},
+		{
+			"Id": 582,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 19,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-1df.png"
+		},
+		{
+			"Id": 583,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 19,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-1db.png"
+		},
+		{
+			"Id": 584,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 16,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-3ds.png"
+		},
+		{
+			"Id": 585,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 16,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-3df.png"
+		},
+		{
+			"Id": 586,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 16,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-3db.png"
+		},
+		{
+			"Id": 587,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 16,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-2ds.png"
+		},
+		{
+			"Id": 588,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 19,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Hvidolie-115cm-2ds.png"
+		},
+		{
+			"Id": 589,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 16,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-2df.png"
+		},
+		{
+			"Id": 590,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 16,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-1ds.png"
+		},
+		{
+			"Id": 591,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 16,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-1df.png"
+		},
+		{
+			"Id": 592,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 16,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-1db.png"
+		},
+		{
+			"Id": 593,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 17,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-3ds.png"
+		},
+		{
+			"Id": 594,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 17,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-3df.png"
+		},
+		{
+			"Id": 595,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 17,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-3db.png"
+		},
+		{
+			"Id": 596,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 17,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-2ds.png"
+		},
+		{
+			"Id": 597,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 17,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Hvidolie-2df.png"
+		},
+		{
+			"Id": 598,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 16,
+			"Alt": "Egetræsbord I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Borde/Egetræsborde/Skrivebord-Naturolie-2db.png"
+		},
+		{
+			"Id": 599,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 32,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-3df.png"
+		},
+		{
+			"Id": 600,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 23,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-2db.png"
+		},
+		{
+			"Id": 601,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 23,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-2ds.png"
+		},
+		{
+			"Id": 602,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-5ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-5df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-5ds.png"
+		},
+		{
+			"Id": 603,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-5df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-5df.png"
+		},
+		{
+			"Id": 604,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-5db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-5db.png"
+		},
+		{
+			"Id": 605,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-4ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-4df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-4ds.png"
+		},
+		{
+			"Id": 606,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-4df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-4df.png"
+		},
+		{
+			"Id": 607,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-4db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-4db.png"
+		},
+		{
+			"Id": 608,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-3ds.png"
+		},
+		{
+			"Id": 609,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-3df.png"
+		},
+		{
+			"Id": 610,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-3db.png"
+		},
+		{
+			"Id": 611,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-2ds.png"
+		},
+		{
+			"Id": 612,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-2df.png"
+		},
+		{
+			"Id": 613,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-2db.png"
+		},
+		{
+			"Id": 614,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-1ds.png"
+		},
+		{
+			"Id": 615,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-1df.png"
+		},
+		{
+			"Id": 616,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-1db.png"
+		},
+		{
+			"Id": 617,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-7ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-7df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-7ds.png"
+		},
+		{
+			"Id": 618,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-7df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-7df.png"
+		},
+		{
+			"Id": 619,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-6db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-6db.png"
+		},
+		{
+			"Id": 620,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-6df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-6df.png"
+		},
+		{
+			"Id": 621,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-6ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-6df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-6ds.png"
+		},
+		{
+			"Id": 622,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-7db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-7db.png"
+		},
+		{
+			"Id": 623,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 4,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-3db.png"
+		},
+		{
+			"Id": 624,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 4,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-2ds.png"
+		},
+		{
+			"Id": 625,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 4,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-2df.png"
+		},
+		{
+			"Id": 626,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 4,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-2db.png"
+		},
+		{
+			"Id": 627,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 4,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-1ds.png"
+		},
+		{
+			"Id": 628,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 4,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-1df.png"
+		},
+		{
+			"Id": 629,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 4,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-40cm-1db.png"
+		},
+		{
+			"Id": 630,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 13,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-3ds.png"
+		},
+		{
+			"Id": 631,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-7db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-7db.png"
+		},
+		{
+			"Id": 632,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 13,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-3df.png"
+		},
+		{
+			"Id": 633,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 13,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-2ds.png"
+		},
+		{
+			"Id": 634,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 13,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-2df.png"
+		},
+		{
+			"Id": 635,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 13,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-2db.png"
+		},
+		{
+			"Id": 636,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 13,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-1ds.png"
+		},
+		{
+			"Id": 637,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 13,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-1df.png"
+		},
+		{
+			"Id": 638,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 13,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-1db.png"
+		},
+		{
+			"Id": 639,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-7ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-7df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-7ds.png"
+		},
+		{
+			"Id": 640,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-7df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 26,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Sortolie-7df.png"
+		},
+		{
+			"Id": 641,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 13,
+			"Alt": "Væghylde I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Hylder/Egetræshylder/Væghylde-Hvidolie-100cm-3db.png"
+		},
+		{
+			"Id": 642,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 23,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-2df.png"
+		},
+		{
+			"Id": 643,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-6ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-6df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-6ds.png"
+		},
+		{
+			"Id": 644,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-6db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-6db.png"
+		},
+		{
+			"Id": 645,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-5df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-5df.png"
+		},
+		{
+			"Id": 646,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-5db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-5db.png"
+		},
+		{
+			"Id": 647,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-4ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-4df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-4ds.png"
+		},
+		{
+			"Id": 648,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-4df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-4df.png"
+		},
+		{
+			"Id": 649,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-4db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-4db.png"
+		},
+		{
+			"Id": 650,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-3ds.png"
+		},
+		{
+			"Id": 651,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-3df.png"
+		},
+		{
+			"Id": 652,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-3db.png"
+		},
+		{
+			"Id": 653,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-2ds.png"
+		},
+		{
+			"Id": 654,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-2df.png"
+		},
+		{
+			"Id": 655,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-2db.png"
+		},
+		{
+			"Id": 656,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-1ds.png"
+		},
+		{
+			"Id": 657,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-1df.png"
+		},
+		{
+			"Id": 658,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-1db.png"
+		},
+		{
+			"Id": 659,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 23,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-3ds.png"
+		},
+		{
+			"Id": 660,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 23,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-3df.png"
+		},
+		{
+			"Id": 661,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 23,
+			"Alt": "Egetræsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Entrebænk-Sortolie-170cm-3db.png"
+		},
+		{
+			"Id": 662,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-5ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-5df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-5ds.png"
+		},
+		{
+			"Id": 663,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-6db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-6db.png"
+		},
+		{
+			"Id": 664,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-6df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-6df.png"
+		},
+		{
+			"Id": 665,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-6ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-6df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-6ds.png"
+		},
+		{
+			"Id": 666,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-5ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-5df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-5ds.png"
+		},
+		{
+			"Id": 667,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-5df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-5df.png"
+		},
+		{
+			"Id": 668,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-5db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-5db.png"
+		},
+		{
+			"Id": 669,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-4ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-4df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-4ds.png"
+		},
+		{
+			"Id": 670,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-4df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-4df.png"
+		},
+		{
+			"Id": 671,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-4db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-4db.png"
+		},
+		{
+			"Id": 672,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-3ds.png"
+		},
+		{
+			"Id": 673,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-3df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-3df.png"
+		},
+		{
+			"Id": 674,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-6df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-6df.png"
+		},
+		{
+			"Id": 675,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-3db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-3db.png"
+		},
+		{
+			"Id": 676,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-2df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-2df.png"
+		},
+		{
+			"Id": 677,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-2db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-2db.png"
+		},
+		{
+			"Id": 678,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-1ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-1df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-1ds.png"
+		},
+		{
+			"Id": 679,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-1df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-1df.png"
+		},
+		{
+			"Id": 680,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-1db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-1db.png"
+		},
+		{
+			"Id": 681,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-7ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-7df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-7ds.png"
+		},
+		{
+			"Id": 682,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-7df.png",
+			"Source2": null,
+			"ImageType": 2,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-7df.png"
+		},
+		{
+			"Id": 683,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-7db.png",
+			"Source2": null,
+			"ImageType": 1,
+			"Size": 0,
+			"ProductId": 25,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Hvidolie-7db.png"
+		},
+		{
+			"Id": 684,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-2ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-2df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 24,
+			"Alt": "Opbevaringsbænk I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Bænke/Egetræsbænke/Opbevaringsbænk-Naturolie-2ds.png"
+		},
+		{
+			"Id": 685,
+			"Source": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-3ds.png",
+			"Source2": "https://static.nykant.dk/Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-3df.png",
+			"ImageType": 0,
+			"Size": 0,
+			"ProductId": 32,
+			"Alt": "Væghængt Tøjstativ I Massivt Egetræ",
+			"Path": "Egetræsmøbler/Tøjstativer/Træ-Tøjstativer/Hængende-Tøjstativer/Væghængt-Tøjstativ-Sortolie-3ds.png"
+		}
+	]
+}

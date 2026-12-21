@@ -1,0 +1,102 @@
+﻿@inject HttpClient HttpClient
+@inject NavigationManager NavigationManager
+
+<div id="nav-links">
+    <i id="burger-close" class="far fa-times-circle right"></i>
+    <div class="sb-example-3 sidepadding">
+        <div class="search__container">
+            <form @onsubmit="submitMobile">
+                <input @bind-value="@searchInput"  class="search__input" type="text" name="searchString" placeholder="SØG">
+                </form>
+        </div>
+    </div>
+    <a @onclick="() => update(galleryPath)">MØBLER</a>
+    <a @onclick="() => update(aboutPath)">OM OS</a>
+
+    <div id="nav-links-product-filter">
+        <a @onclick="() => update(productPath1)">Tøjstativer</a>
+        <a @onclick="() => update(productPath3)">Borde</a>
+        <a @onclick="() => update(productPath5)">Hylder</a>
+        <a @onclick="() => update(productPath4)">Bænke</a>
+        <a @onclick="() => update(productPath2)">Bøjler</a>
+    </div>
+</div>
+
+<div id="navbar" class="navbar">
+    <div class="desktop-navbar-wrap">
+        <div class="my-row">
+            <div class="logo-link">
+                <a href="/">
+                    <div id="logo">
+                        <img src="https://static.nykant.dk/images/Nykant-Logo.svg" />
+                    </div>
+                </a>
+            </div>
+
+            <div id="searchbox" class="sb-example-3 right">
+                <div class="search__container">
+                    <form @onsubmit="submit">
+                        <input @bind-value="@searchInput" class="search__input" type="text" name="searchString" placeholder="SØG">
+                    </form>
+                </div>
+            </div>
+
+            <a href="javascript:void(0);" id="nav-burger">
+                <img class="nav-svg" src="https://static.nykant.dk/lib/svg/bars.svg" />
+            </a>
+        </div>
+
+        <div id="desktop-row" class="my-row">
+            <a id="product-link" href="/Møbler">MØBLER</a>
+            <a href="Om">OM OS</a>
+        </div>
+
+
+        <div id="navbar-product-filter">
+            <a href="/møbler/tøjstativer">Tøjstativer</a>
+            <a href="/møbler/borde">Borde</a>
+            <a href="/møbler/hylder">Hylder</a>
+            <a href="/møbler/bænke">Bænke</a>
+            <a href="/møbler/bøjler">Bøjler</a>
+        </div>
+
+    </div>
+</div>
+
+@code {
+    private List<Category> Categories { get; set; }
+    private string searchInput { get; set; }
+
+    string galleryPath = "/Møbler";
+    string aboutPath = "/Om";
+    string productPath1 = "/møbler/tøjstativer";
+    string productPath2 = "/møbler/bøjler";
+    string productPath3 = "/møbler/borde";
+    string productPath4 = "/møbler/bænke";
+    string productPath5 = "/møbler/hylder";
+
+    protected override async Task OnInitializedAsync()
+    {
+        var categoryService = new CategoryService(HttpClient);
+
+        Categories = await categoryService.GetCategoriesAsync();
+    }
+
+    private void submit()
+    {
+        NavigationManager.NavigateTo($"/Møbler/{searchInput}");
+        StateHasChanged();
+    }
+
+    private void submitMobile()
+    {
+        NavigationManager.NavigateTo($"/Møbler/{searchInput}");
+        NavigationManager.Refresh();
+    }
+
+    private void update(string path)
+    {
+        NavigationManager.NavigateTo(path);
+        NavigationManager.Refresh();
+    }
+}

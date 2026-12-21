@@ -1,0 +1,208 @@
+﻿@inject NavigationManager Nav
+
+<div class="pop" id="pop">
+    <i id="close-pop" class="far fa-times-circle right"></i>
+    <img align="middle" loading="lazy" class="bigImg" id="bigImg" alt="@Item.Title" />
+</div>
+
+<div class="my-row top-padding bottom-padding">
+    <div class="col-10 center" id="details-wrapper">
+        <div class="col-8 left" id="details-left">
+            <div class="product-slideshow" id="product-slideshow">
+                <div class="product-slide-container" id="product-slide-container">
+                    @foreach (var image in SlideImages)
+                    {
+                        if (count > 1)
+                        {
+                            <div class="product-slide">
+                                <img loading="lazy" align="middle" data-fullscreenSrc="@image.Source2" src="@image.Source" alt="@image.Alt" />
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="product-slide">
+                                <img align="middle" data-fullscreenSrc="@image.Source2" src="@image.Source" alt="@image.Alt" />
+                            </div>
+                        }
+                        count++;
+                    }
+                </div>
+            </div>
+
+            <div class="my-row top-side-padding">
+                <div class="product-slide-buttons" id="product-slide-buttons">
+                    @foreach (var image in SlideImages)
+                    {
+                        <div class="product-slide-button">
+                            <img src="@image.Source" alt="@image.Alt" />
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="col-4 left" id="details-right">
+            <div class="details-info-wrap">
+
+                <p class="product-name">@Item.Name</p>
+
+                <p class="right">kr. @Item.Price</p>
+
+                <div class="fake-box">
+                    <p class="left">@Item.Oil</p>
+                    <p class="right">@Item.Length</p>
+                </div>
+
+                @if (ItemProductLengths.Count() > 0)
+                {
+
+                    <select @onchange="OnSelectionChanged" id="length-select">
+                        <option>Længder</option>
+                        @foreach (var length in ItemProductLengths)
+                        {
+                            <option value="@length.ProductReferenceId" >@length.Length</option>
+                        }
+                    </select>
+                }
+
+                <div class="product-amount">
+                    @if (Item.Amount > 0)
+                    {
+                        @if (Item.Amount > 10)
+                        {
+                            <p class="green-text">På Lager: 10+</p>
+                        }
+                        else
+                        {
+                            if (Item.Amount < 5)
+                            {
+                                <p class="green-text">På Lager: @Item.Amount</p>
+                            }
+                            else
+                            {
+                                <p class="green-text">På Lager: @Item.Amount</p>
+                            }
+
+                        }
+                    }
+                    else
+                    {
+                        <p class="red-text">Ikke På Lager</p>
+                    }
+                </div>
+
+                <div id="color-select">
+                    <p>Farver</p>
+                    @foreach (var color in ItemColors)
+                    {
+                        if (color.EColor == Item.EColor)
+                        {
+                            <div class="color current-color">
+                                <a @onclick="() => Update(color.ProductSourceId)">
+                                    <img src="@color.ImgSrc" alt="@color.Alt" />
+                                </a>
+
+                            </div>
+                        }
+                        else
+                        {
+
+                            <div class="color">
+                                <a @onclick="() => Update(color.ProductSourceId)">
+                                    <img src="@color.ImgSrc" alt="@color.Alt" />
+                                </a>
+                            </div>
+                        }
+
+                    }
+                </div>
+
+            </div>
+        </div>
+
+        <div class="sidestepper col-8 left">
+            <div class="sidestep-headers" id="sidestep-headers">
+                <div class="active" data-number="1">Beskrivelse</div>
+                <div data-number="2">Specifikationer</div>
+                @if (Item.AssemblyPath != "none")
+                {
+                    <div data-number="3">Samlevejledning</div>
+                }
+            </div>
+            <div class="sidestep-bodies" id="sidestep-bodies">
+                <div class="active">
+                    <h1 class="underline">@Item.Title</h1>
+                    <h2>@Item.Description</h2>
+                </div>
+                <div>
+                    <table>
+                        @(new MarkupString(Item.Size))
+                        @(new MarkupString(Item.Materials))
+                        @(new MarkupString(Item.Package))
+                        @if (Item.Note != null)
+                        {
+                            @(new MarkupString(Item.Note))
+                        }
+                    </table>
+                </div>
+                <div>
+                    <a href="@Item.AssemblyPath">Download</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+    [Parameter]
+    public string Length { get; set; }
+    [Parameter]
+    public string Color { get; set; }
+    [Parameter]
+    public EventCallback<int> OnUpdate { get; set; }
+    [Parameter]
+    public List<Models.Category> Categories { get; set; }
+    [Parameter]
+    public List<Color> Colors { get; set; }
+    [Parameter]
+    public List<Models.Product> Products { get; set; }
+    [Parameter]
+    public List<ProductLength> ProductLengths { get; set; }
+    [Parameter]
+    public List<Image> Images { get; set; }
+    [Parameter]
+    public string Query { get; set; }
+    private string selectedOption;
+    bool loading = true;
+    private List<Image> SlideImages { get; set; }
+    private List<Color> ItemColors { get; set; }
+    private Models.Category Category { get; set; }
+    private List<ProductLength> ItemProductLengths { get; set; }
+    private Models.Product Item { get; set; }
+    int count = 1;
+
+    protected override Task OnParametersSetAsync()
+    {
+        Item = Products.FirstOrDefault(x => x.Id == Id);
+        var productImages = Images.Where(x => x.ProductId == Id);
+        SlideImages = productImages.Where(x => x.ImageType == ImageType.DetailsSlide).Reverse().ToList();
+        Category = Categories.FirstOrDefault(x => x.Id == Item.CategoryId);
+        ItemColors = Colors.Where(x => x.ProductId == Id).ToList();
+        ItemProductLengths = ProductLengths.Where(x => x.ProductId == Id).ToList();
+
+        return base.OnParametersSetAsync();
+    }
+
+    private async Task Update(int id)
+    {
+        await OnUpdate.InvokeAsync(id);
+    }
+
+    private async Task OnSelectionChanged(ChangeEventArgs e)
+    {
+        Item = Products.FirstOrDefault(x => x.Id == int.Parse(e.Value.ToString()));
+        await Update(Item.Id);
+    }
+}

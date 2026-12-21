@@ -1,0 +1,96 @@
+﻿@page "/Møbler/{searchString?}"
+@inject CategoryService categoryService
+@inject ProductService productService
+@inject ColorService colorService
+
+<PageTitle>Egetræ møbler | Køb minimalistiske møbler i massivt egetræ</PageTitle>
+
+<link rel="stylesheet" type="text/css" href="https://static.nykant.dk/css/product-gallery.min.css" />
+
+@if (loading)
+{
+    <Loading />
+}
+else
+{
+    <div class="my-row">
+        <div class="col-6 center col-wrapper">
+            <div class="filter">
+                @foreach (var category in Model.Categories)
+                {
+                // make child components to update !
+                    <div class="category">
+                        <a @onclick="() => UpdateCategory(category)" href="/Møbler/@category.Name">@category.Name</a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+    @if(Category == null)
+    {
+        <div class="my-row fullscreen-row">
+            <div class="col-10 center col-wrapper top-side-padding">
+                <div id="product-list">
+                    <ProductList Model="Model" SearchString="@searchString" />
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="my-row fullscreen-row">
+            <div class="col-10 center col-wrapper top-side-padding">
+                <div id="product-list">
+                    <CategoryList Model="Model" Category="@Category"/>
+                </div>
+            </div>
+        </div>
+    }
+
+    <script src="https://static.nykant.dk/JS/products.min.js"></script>
+}
+
+
+
+@code {
+    [Parameter]
+    public string searchString { get; set; }
+    public Category Category { get; set; } = null;
+    private GalleryVM Model = null;
+    bool loading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        Model = new GalleryVM();
+
+        Model.Categories = await categoryService.GetCategoriesAsync();
+        Model.Products = await productService.GetProductsAsync();
+        Model.Colors = await colorService.GetColorsAsync();
+
+    }
+
+    protected override async Task OnParametersSetAsync()
+    {
+        Category = null;
+        if(searchString != null)
+        {
+            foreach (var category in Model.Categories)
+            {
+                if (category.Name.ToLower() == searchString.ToLower())
+                {
+                    Category = category;
+                }
+            }
+        }
+
+        loading = false;
+
+        StateHasChanged();
+    }
+
+    private void UpdateCategory(Category category)
+    {
+        Category = category;
+        StateHasChanged();
+    }
+}

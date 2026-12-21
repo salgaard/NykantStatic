@@ -1,0 +1,270 @@
+﻿@page "/"
+@inject CategoryService categoryService
+@inject ImageService imageService
+@inject ProductService productService
+
+<PageTitle>Nykant</PageTitle>
+
+<link rel="stylesheet" type="text/css" href="https://static.nykant.dk/css/front-page.min.css" />
+<link rel="stylesheet" type="text/css" href="https://static.nykant.dk/css/karusel.min.css" />
+
+@if (loading)
+{
+    <Loading />
+}
+else
+{
+    <div id="lb-back">
+        <div id="lb-img"></div>
+    </div>
+
+    <div class="my-row">
+        <div class="slideshow" id="slideshow">
+
+            <div id="slideshow-prev" class="slideshow-button">
+                <img class="absolute-center" src="https://static.nykant.dk/lib/svg/arrow-left.svg" />
+            </div>
+            <div id="slideshow-next" class="slideshow-button">
+                <img class="absolute-center" src="https://static.nykant.dk/lib/svg/arrow-right.svg" />
+            </div>
+            <div class="slide-container" id="slide-container">
+                <div class="slide">
+                    <picture>
+                        <source srcset="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Skrivebord-Tøjstativ-Opbevaringsbænk-dt.png" media="(min-width: 600px)">
+                        <source srcset="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Skrivebord-Tøjstativ-Opbevaringsbænk-dt.png" media="(min-width: 1000px)">
+                        <img src="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Skrivebord-1mb.png" alt="Egetræsmøbler I Miljø">
+                    </picture>
+                </div>
+                <div class="slide">
+                    <picture>
+                        <source srcset="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Skrivebord-Tøjstativ-dt.png" media="(min-width: 1000px)">
+                        <source srcset="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Skrivebord-Tøjstativ-dt.png" media="(min-width: 600px)">
+                        <img loading="lazy" src="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Skrivebord-2mb.png" alt="Egetræsmøbler I Miljø">
+                    </picture>
+                </div>
+                <div class="slide">
+                    <picture>
+                        <source srcset="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Opbevaringsbænk-Tøjstativ-dt.png" media="(min-width: 1000px)">
+                        <source srcset="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Opbevaringsbænk-Tøjstativ-dt.png" media="(min-width: 600px)">
+                        <img loading="lazy" src="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Skrivebord-Væghylder-mb.png" alt="Egetræsmøbler I Miljø">
+                    </picture>
+                </div>
+                <div class="slide">
+                    <picture>
+                        <source srcset="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Skrivebord-Entrebænk-Opbevaringsbænk-Ophængt-Tøjstativ-dt.png" media="(min-width: 1000px)">
+                        <source srcset="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Skrivebord-Entrebænk-Opbevaringsbænk-Ophængt-Tøjstativ-dt.png" media="(min-width: 600px)">
+                        <img loading="lazy" src="https://static.nykant.dk/Egetræsmøbler\Miljø\Egetræsmøbler-Opbevaringsbænk-Ophængt-Tøjstativ-Entrebænk-mb.png" alt="Egetræsmøbler I Miljø">
+                    </picture>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="my-row top-side-padding">
+        <div class="col-1 center">
+            <div class="slide-buttons" id="slide-buttons">
+                <input id="radio1" type="radio" name="slide" checked />
+                <input id="radio2" type="radio" name="slide" />
+                <input id="radio3" type="radio" name="slide" />
+                <input id="radio4" type="radio" name="slide" />
+            </div>
+        </div>
+    </div>
+
+
+    <div class="my-row top-padding bottom-padding">
+        <div class="col-6 center">
+            <div class="about-us" id="about-us">
+                <h1>MØBLER I DANSK DESIGN</h1>
+                <h2 class="bigsize">Nykant er et nyt dansk møbel brand, med inspiration fra dansk design.</h2>
+                <p id="about-us-text">
+                    Med kærlighed til træ, vil vi være med til at innovere møbelindustrien. Vi sætter meget pris på minimalistiske detajler, og går efter at tegne nogle unikke og praktiske designs, med æstetik, som gør møblet mere tiltrækkende, hver gang man kigger på det. Det er møbler i dansk design med kant.
+                </p>
+
+                <a href="/Om">
+                    <div class="follow-container" id="follow-container-about">
+
+                        <div id="follow-box-about">
+                            <p id="follow-about">MERE OM NYKANT</p>
+                        </div>
+
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div class="my-row top-padding bottom-padding">
+        <div class="col-12">
+            <div class="favorites">
+                <div id="favorites-header" class="favorites-header">
+                    <p class="titlesize">FAVORITTER</p>
+                </div>
+                <div class="col-6 left favorite-item">
+                    <a onclick="FavoriteClick()" href="/produkt/@Model.Dagmar.Id">
+                        <img loading="lazy" class="absolute-center favorite-img" src="@Model.DagmarImg.Source" alt="@Model.DagmarImg.Alt" />
+                        <div id="follow-container">
+                            <div class="follow-container" id="follow-container-table">
+                                <div class="follow-box" id="follow-box-table">
+                                    <p id="follow-name-baenk">@Model.Dagmar.Name</p>
+                                    <p id="follow-oil">@Model.Dagmar.Oil</p>
+                                    <p id="follow-price">
+                                        kr. @Model.Dagmar.Price
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 left favorite-item">
+                    <a onclick="FavoriteClick()" href="/produkt/@Model.Filippa.Id">
+                        <img loading="lazy" class="absolute-center favorite-img" src="@Model.FilippaImg.Source" alt="@Model.FilippaImg.Alt" />
+                        <div id="follow-container">
+                            <div class="follow-container" id="follow-container-baenk">
+                                <div class="follow-box" id="follow-box-baenk">
+                                    <p id="follow-name-baenk">@Model.Filippa.Name</p>
+                                    <p id="follow-oil">@Model.Filippa.Oil</p>
+                                    <p id="follow-price">
+                                        kr. @Model.Filippa.Price
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 left favorite-item">
+                    <a onclick="FavoriteClick()" href="/produkt/@Model.Nora.Id">
+                        <img loading="lazy" class="absolute-center favorite-img" src="@Model.NoraImg.Source" alt="@Model.NoraImg.Alt" />
+                        <div class="follow-container" id="follow-container-rack">
+                            <div class="follow-box" id="follow-box-rack">
+                                <p id="follow-name-rack">@Model.Nora.Name</p>
+                                <p id="follow-oil-rack">@Model.Nora.Oil</p>
+                                <p id="follow-price-rack">
+                                    kr. @Model.Nora.Price
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 left favorite-item">
+                    <a onclick="FavoriteClick()" href="/produkt/@Model.Thyra.Id">
+                        <img loading="lazy" class="absolute-center favorite-img" src="@Model.ThyraImg.Source" alt="@Model.ThyraImg.Alt" />
+                        <div id="follow-container">
+                            <div class="follow-container" id="follow-container-kortbaenk">
+                                <div class="follow-box" id="follow-box-kortbaenk">
+                                    <p id="follow-name-baenk">@Model.Thyra.Name</p>
+                                    <p id="follow-oil">@Model.Thyra.Oil</p>
+                                    <p id="follow-price">
+                                        kr. @Model.Thyra.Price
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="my-row top-padding bottom-padding">
+        <div class="col-12 center z200 category-fp-header">
+            <p class="text-center titlesize">KATEGORIER</p>
+        </div>
+
+        <div class="col-12">
+            @foreach (var category in Model.Categories)
+            {
+                <a onclick="CategoryClick()" class="category-fp" href="/Møbler/@category.Name">
+                    <img loading="lazy" class="absolute-center" src="@category.ImgSource" alt="@category.Alt" />
+                    <p class="centered">@category.Name</p>
+                </a>
+            }
+        </div>
+
+    </div>
+
+
+
+    <div class="my-row top-padding bottom-padding">
+        <div class="col-8 center">
+            <div class="about-wood">
+                <h2 class="text-center titlesize">VI <i class="fa fa-heart padding-10"></i> TRÆMØBLER</h2>
+                <p class="bigsize"><i class="fa fa-tree"></i>Er verdens mest miljøvenlige råstof.</p>
+                <p><i class="fa fa-tree"></i>Tager CO2 fra luften og lægger det på lager i træprodukter.</p>
+                <p><i class="fa fa-tree"></i>Er en fornyelig ressource.</p>
+                <p><i class="fa fa-tree"></i>Kan genbruges.</p>
+                <p><i class="fa fa-tree"></i>Giver intet affald, men CO2-neutral energi når det brændes.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://static.nykant.dk/JS/swiped-events.min.js"></script>
+    <script src="/JS/slideshow.js"></script>
+}
+
+
+
+@code {
+    private FrontPageVM Model = null;
+    private List<Models.Category> Categories { get; set; }
+    private List<Image> Images { get; set; }
+    private List<Models.Product> Products { get; set; }
+    bool loading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        Model = new FrontPageVM();
+
+        Categories = await categoryService.GetCategoriesAsync();
+        Images = await imageService.GetImagesAsync();
+        Products = await productService.GetProductsAsync();
+
+        Model.Categories = Categories;
+
+        foreach (var product in Products)
+        {
+            switch (product.Id)
+            {
+                case 16:
+                    Model.Dagmar = product;
+                    break;
+                case 24:
+                    Model.Filippa = product;
+                    break;
+                case 18:
+                    Model.Thyra = product;
+                    break;
+                case 27:
+                    Model.Nora = product;
+                    break;
+            }
+        }
+
+        foreach (var image in Images)
+        {
+            switch (image.Id)
+            {
+                case 587:
+                    Model.DagmarImg = image;
+                    break;
+                case 617:
+                    Model.FilippaImg = image;
+                    break;
+                case 517:
+                    Model.ThyraImg = image;
+                    break;
+                case 509:
+                    Model.NoraImg = image;
+                    break;
+            }
+        }
+
+        loading = false;
+
+        StateHasChanged();
+    }
+}

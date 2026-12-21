@@ -1,0 +1,196 @@
+﻿@* <div class="col-12 left ">
+    <div id="current-filter">
+        <div class="spinner hidden" id="filterspinner"></div>
+        <h1>
+            @if (ViewBag.CurrentFilter != null)
+            {
+                <i class="fas fa-search"></i>
+                @ViewBag.CurrentFilter
+                ;
+            }
+        </h1>
+    </div>
+</div> *@
+
+@foreach (var item in products)
+{
+    if (item.EColor == EColor.Nature)
+    {
+        var colors = new List<Color>();
+        foreach (var color in Model.Colors)
+        {
+            if (item.Id == color.ProductId)
+            {
+                colors.Add(color);
+            }
+        }
+        if (products.Count < 3)
+        {
+
+            <div class="col-4 center product-col">
+                @if (colors.Count > 1)
+                {
+                    <div class="product-item-colors">
+                        @foreach (var color in colors)
+                        {
+                            if (color.EColor != EColor.Nature)
+                            {
+                                <a class="product-item-color" href="/Produkt/@color.ProductSourceId?color=@color.EColor.ToString()">
+                                    <img src="@color.ImgSrc" alt="@color.Alt" />
+                                </a>
+                            }
+                        }
+                    </div>
+                }
+
+                <div class="product-item">
+                    <a href="/Produkt/@item.Id">
+
+                        <div class="product-images">
+                            @if (item.Discount != 0)
+                            {
+                                <div class="product-discount">
+                                    <p class="red-text">-@item.Discount%</p>
+                                </div>
+                            }
+                            @if (count > 5)
+                            {
+                                <div class="primary-img">
+                                    <img loading="lazy" src="@item.GalleryImage1" alt="@item.Alt" />
+                                </div>
+                                count++;
+                            }
+                            else
+                            {
+                                <div class="primary-img">
+                                    <img src="@item.GalleryImage1" alt="@item.Alt" />
+                                </div>
+                                count++;
+                            }
+
+                            <div class="secondary-img">
+                                <img loading="lazy" src="@item.GalleryImage2" alt="@item.Alt" />
+                            </div>
+                        </div>
+                        <div class="product-item-inside">
+                            <div class="product-text">
+                                <p>@item.Name</p>
+
+                                    <p>kr. @item.Price</p>
+ 
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        }
+        else
+        {
+            <div class="col-4 left product-col">
+                @if (colors.Count() > 1)
+                {
+                    <div class="product-item-colors">
+                        @foreach (var color in colors)
+                        {
+                            if (color.EColor != EColor.Nature)
+                            {
+                                <a class="product-item-color" href="/Produkt/@color.ProductSourceId">
+                                    <img src="@color.ImgSrc" alt="@color.Alt" />
+                                </a>
+                            }
+                        }
+                    </div>
+                }
+
+                <div class="product-item">
+                    <a href="/Produkt/@item.Id">
+
+                        <div class="product-images">
+                            @if (item.Discount != 0)
+                            {
+                                <div class="product-discount">
+                                    <p class="red-text">-@item.Discount%</p>
+                                </div>
+                            }
+                            @if (count > 5)
+                            {
+                                <div class="primary-img">
+                                    <img loading="lazy" src="@item.GalleryImage1" alt="@item.Alt" />
+                                </div>
+                                count++;
+                            }
+                            else
+                            {
+                                <div class="primary-img">
+                                    <img src="@item.GalleryImage1" alt="@item.Alt" />
+                                </div>
+                                count++;
+                            }
+
+                            <div class="secondary-img">
+                                <img loading="lazy" src="@item.GalleryImage2" alt="@item.Alt" />
+                            </div>
+                        </div>
+                        <div class="product-item-inside">
+                            <div class="product-text">
+                                <p>@item.Name</p>
+                                    <p>kr. @item.Price</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        }
+    }
+}
+
+@code {
+    [Parameter]
+    public GalleryVM Model { get; set; }
+    [Parameter]
+    public string SearchString { get; set; }
+    private int count = 1;
+    private List<Models.Product> products = new List<Models.Product>();
+
+    protected override async Task OnParametersSetAsync()
+    {
+        if(SearchString == null)
+        {
+            products = Model.Products.Where(x => x.EColor == EColor.Nature).ToList();
+            for (int i = 0; i < products.Count; i++)
+            {
+                if (products[i].Name == "Ingeborg Hylden")
+                {
+                    if (products[i].Length != "40 cm.")
+                    {
+                        products.RemoveAt(i);
+                    }
+                }
+            }
+        }
+        else
+        {
+            products = new List<Models.Product>();
+            SearchString = SearchString.ToLower();
+            foreach(var product in Model.Products)
+            {
+                if (product.UrlName.ToLower().Contains(SearchString) || product.Name.ToLower().Contains(SearchString) || product.EColor.ToString().ToLower().Contains(SearchString) || product.Description.ToLower().Contains(SearchString) || product.Title.ToLower().Contains(SearchString) || product.Oil.ToLower().Contains(SearchString))
+                {
+                    products.Add(product);
+                }
+            }
+            products = products.Where(x => x.EColor == EColor.Nature).ToList();
+            for (int i = 0; i < products.Count; i++)
+            {
+                if (products[i].Name == "Ingeborg Hylden")
+                {
+                    if (products[i].Length != "40 cm.")
+                    {
+                        products.RemoveAt(i);
+                    }
+                }
+            }
+        }
+    }
+}
